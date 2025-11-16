@@ -1,0 +1,7 @@
+<svg width="600" height="450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="450" fill="#0d5c63"/>
+  <text x="300" y="200" font-family="Arial, sans-serif" font-size="32" fill="white" text-anchor="middle" dominant-baseline="middle">Mentor Diajar.in</text>
+  <text x="300" y="240" font-family="Arial, sans-serif" font-size="18" fill="#a0d5d8" text-anchor="middle" dominant-baseline="middle">Belajar Coding Bersama Expert</text>
+  <circle cx="300" cy="300" r="40" fill="#ffffff" opacity="0.3"/>
+  <text x="300" y="310" font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle" dominant-baseline="middle">👨‍💻</text>
+</svg>
