@@ -117,7 +117,7 @@ include 'header.php';
                 <div class="founder-card"><img src="assets/images/founders/damar.jpg" alt="Damar Satriatama Putra"><div class="card-body"><h5 class="card-title">Damar Satriatama Putra</h5><p class="card-text">Chief Executive Officer</p></div></div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4">
-                <div class="founder-card"><img src="assets/images/founders/bayu1.jpg" alt="Bayu Aji Prayoga"><div class="card-body"><h5 class="card-title">Bayu Aji Prayoga</h5><p class="card-text">Chief Academic Officer</p></div></div>
+                <div class="founder-card"><img src="assets/images/founders/bayu.jpg" alt="Bayu Aji Prayoga"><div class="card-body"><h5 class="card-title">Bayu Aji Prayoga</h5><p class="card-text">Chief Academic Officer</p></div></div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4">
                 <div class="founder-card"><img src="assets/images/founders/bintang.jpg" alt="Bintang Akmal Kurniawan"><div class="card-body"><h5 class="card-title">Bintang Akmal Kurniawan</h5><p class="card-text">Chief Technology Officer</p></div></div>

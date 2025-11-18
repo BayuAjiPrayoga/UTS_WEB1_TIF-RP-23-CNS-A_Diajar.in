@@ -23,8 +23,7 @@
 
 /* Specific positioning for Bayu's image to match others */
 .founder-card img[src*="bayu1.jpg"] {
-  object-position: center 10%;
-  width: 70%;
+  object-position: center 50%; 
 }
 
 .founder-card .card-body {

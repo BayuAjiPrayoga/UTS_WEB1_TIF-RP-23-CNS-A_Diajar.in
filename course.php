@@ -31,7 +31,7 @@ include 'header.php';
 
         <div class="row">
             <div class="col-lg-4 col-md-6 mb-4">
-                <a href="#" class="course-card">
+                <a href="detail-course.php" class="course-card">
                     <div class="course-card-image-container">
                         <img src="assets/images/courses/tbcourse.jpg" class="course-card-image" alt="Fullstack Go ReactJS">
                         <span class="badge rounded-pill discount-badge bg-success">70.2% Off</span>
@@ -45,7 +45,7 @@ include 'header.php';
             </div>
 
             <div class="col-lg-4 col-md-6 mb-4">
-                <a href="#" class="course-card">
+                <a href="detail-course.php" class="course-card">
                     <div class="course-card-image-container">
                         <img src="assets/images/courses/fullstack.png" class="course-card-image" alt="Fullstack Next JS">
                         <span class="badge rounded-pill discount-badge bg-success">77% Off</span>
@@ -59,7 +59,7 @@ include 'header.php';
             </div>
 
             <div class="col-lg-4 col-md-6 mb-4">
-                <a href="#" class="course-card">
+                <a href="detail-course.php" class="course-card">
                     <div class="course-card-image-container">
                         <img src="assets/images/courses/laravel-vue-course.png" class="course-card-image" alt="Belajar Laravel">
                         <span class="badge rounded-pill discount-badge bg-success">70.2% Off</span>

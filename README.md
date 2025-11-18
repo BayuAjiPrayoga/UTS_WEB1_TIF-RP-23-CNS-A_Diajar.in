@@ -77,12 +77,39 @@ UTS_WEB1/
 │   │   └── images.css     # Custom styles for images
 │   ├── images/
 │   │   ├── founders/      # Founder profile photos
+│   │   │   ├── bayu.jpg
+│   │   │   ├── bayu1.jpg
+│   │   │   ├── bintang.jpg
+│   │   │   └── damar.jpg
 │   │   ├── courses/       # Course thumbnails
+│   │   │   ├── fullstack.png
+│   │   │   ├── laravel-vue-course.png
+│   │   │   └── tbcourse.jpg
 │   │   └── hero/          # Hero section images
+│   │       ├── diajarin.png
+│   │       └── mentor-illustration.svg
 │   └── README.md          # Assets documentation
-├── *.php                  # Main PHP pages
-├── koneksi.php           # Main database connection
-└── README.md             # Project documentation
+├── Postman/               # API testing screenshots
+│   ├── create.png
+│   ├── delete.png
+│   ├── get data.png
+│   └── update.png
+├── course.php             # Course catalog page
+├── dashboard.php          # User dashboard
+├── detail-course.php      # Course detail page
+├── footer.php             # Footer component
+├── header.php             # Header component
+├── Home.php               # Homepage content
+├── index.php              # Main entry point
+├── koneksi.php            # Main database connection
+├── kontak.php             # Contact page
+├── login.php              # Login page
+├── login_process.php      # Login processing
+├── logout.php             # Logout handler
+├── register.php           # Registration page
+├── register_process.php   # Registration processing
+├── tentang.php            # About page
+└── README.md              # Project documentation
 ```
 
 ## 🗄 Database Schema
@@ -198,7 +225,9 @@ Website ini dioptimalkan untuk berbagai ukuran layar:
 ### GET /api/get.php
 
 Mengambil data course.
-
+<li>Get.php:
+<img src="/Postman/get data.png" alt="get">
+</li>
 **Parameters:**
 
 - `id` (optional) - ID course specific
@@ -219,6 +248,9 @@ Mengambil data course.
 
 Membuat course baru.
 
+<li>create.php:
+      <img src="/Postman/create.png" alt="get">
+    </li>
 **Body:**
 
 ```json
@@ -234,9 +266,17 @@ Membuat course baru.
 
 Update course existing.
 
+<li>update.php:
+      <img src="/Postman/update.png" alt="get">
+    </li>
+
 ### DELETE /api/delete.php?id={id}
 
 Menghapus course berdasarkan ID.
+
+<li>delete.php:
+      <img src="/Postman/delete.png" alt="get">
+    </li>
 
 ## 👥 Tim Founder
 
