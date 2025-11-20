@@ -4,6 +4,7 @@
 **TIF RP-23 CNS A**  
 **Nama:** Bayu Aji Prayoga  
 **NIM:** 23552011194
+**Link Web Hosting:** http://diajarin.wuaze.com
 
 ## 📋 Deskripsi Project
 
@@ -66,50 +67,61 @@ API endpoints untuk operasi CRUD course:
 
 ```
 UTS_WEB1/
-├── api/                    # REST API endpoints
-│   ├── koneksi.php        # Database connection for API
-│   ├── get.php            # GET course data
-│   ├── create.php         # POST new course
-│   ├── update.php         # PUT update course
-│   └── delete.php         # DELETE course
-├── assets/                # Static assets
+├── .git/                  # Git repository data
+├── api/                   # REST API endpoints
+│   ├── koneksi.php       # Database connection for API
+│   ├── get.php           # GET course data
+│   ├── create.php        # POST new course
+│   ├── update.php        # PUT update course
+│   └── delete.php        # DELETE course
+├── assets/               # Static assets
 │   ├── css/
-│   │   └── images.css     # Custom styles for images
+│   │   └── images.css    # Custom styles for images
 │   ├── images/
-│   │   ├── founders/      # Founder profile photos
+│   │   ├── founders/     # Founder profile photos
 │   │   │   ├── bayu.jpg
 │   │   │   ├── bayu1.jpg
 │   │   │   ├── bintang.jpg
 │   │   │   └── damar.jpg
-│   │   ├── courses/       # Course thumbnails
+│   │   ├── courses/      # Course thumbnails
 │   │   │   ├── fullstack.png
 │   │   │   ├── laravel-vue-course.png
 │   │   │   └── tbcourse.jpg
-│   │   └── hero/          # Hero section images
-│   │       ├── diajarin.png
-│   │       └── mentor-illustration.svg
-│   └── README.md          # Assets documentation
-├── Postman/               # API testing screenshots
+│   │   ├── hero/         # Hero section images
+│   │   │   ├── diajarin.png
+│   │   │   └── mentor-illustration.svg
+│   │   └── screenshot tampilan/  # Website screenshots
+│   │       ├── Dashboard_Utama.png
+│   │       ├── Course.png
+│   │       ├── Lihat_Detail_SetelahDiKlik.png
+│   │       ├── Form_login.png
+│   │       ├── Form_register.png
+│   │       ├── Dashboard_User_Setelah_login.png
+│   │       ├── Kontak.png
+│   │       ├── Tentang_Kami.png
+│   │       └── mobile.jpg
+│   └── README.md         # Assets documentation
+├── Postman/              # API testing screenshots
 │   ├── create.png
 │   ├── delete.png
 │   ├── get data.png
 │   └── update.png
-├── course.php             # Course catalog page
-├── dashboard.php          # User dashboard
-├── detail-course.php      # Course detail page
-├── footer.php             # Footer component
-├── header.php             # Header component
-├── Home.php               # Homepage content
-├── index.php              # Main entry point
-├── koneksi.php            # Main database connection
-├── kontak.php             # Contact page
-├── login.php              # Login page
-├── login_process.php      # Login processing
-├── logout.php             # Logout handler
-├── register.php           # Registration page
-├── register_process.php   # Registration processing
-├── tentang.php            # About page
-└── README.md              # Project documentation
+├── course.php            # Course catalog page
+├── dashboard.php         # User dashboard
+├── detail-course.php     # Course detail page
+├── footer.php            # Footer component
+├── header.php            # Header component
+├── Home.php              # Homepage content
+├── index.php             # Main entry point
+├── koneksi.php           # Main database connection
+├── kontak.php            # Contact page
+├── login.php             # Login page
+├── login_process.php     # Login processing
+├── logout.php            # Logout handler
+├── register.php          # Registration page
+├── register_process.php  # Registration processing
+├── tentang.php           # About page
+└── README.md             # Project documentation
 ```
 
 ## 🗄 Database Schema
@@ -225,6 +237,7 @@ Website ini dioptimalkan untuk berbagai ukuran layar:
 ### GET /api/get.php
 
 Mengambil data course.
+
 <li>Get.php:
 <img src="/Postman/get data.png" alt="get">
 </li>
@@ -278,6 +291,71 @@ Menghapus course berdasarkan ID.
       <img src="/Postman/delete.png" alt="get">
     </li>
 
+## 📸 Tampilan Website
+
+### 🏠 Halaman Utama (Homepage)
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/Dashboard_Utama.png" alt="Homepage Diajar.in" width="800"/>
+<p><em>Landing page dengan hero section dan informasi course terbaru</em></p>
+</div>
+
+### 📚 Halaman Course
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/Course.png" alt="Course Page" width="800"/>
+<p><em>Katalog lengkap semua course yang tersedia dengan filter dan pencarian</em></p>
+</div>
+
+### 📖 Detail Course
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/Lihat_Detail_SetelahDiKlik.png" alt="Detail Course" width="800"/>
+<p><em>Informasi lengkap course termasuk materi, mentor, dan tools yang digunakan</em></p>
+</div>
+
+### 🔐 Halaman Login
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/Form_login.png" alt="Login Page" width="800"/>
+<p><em>Form login dengan validasi untuk autentikasi user</em></p>
+</div>
+
+### ✍️ Halaman Register
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/Form_register.png" alt="Register Page" width="800"/>
+<p><em>Form pendaftaran akun baru dengan validasi lengkap</em></p>
+</div>
+
+### 🏛️ Dashboard User
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/Dashboard_User_Setelah_login.png" alt="User Dashboard" width="800"/>
+<p><em>Dashboard personal user dengan statistik dan course yang diikuti</em></p>
+</div>
+
+### 📞 Halaman Kontak
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/Kontak.png" alt="Contact Page" width="800"/>
+<p><em>Informasi kontak lengkap dengan peta lokasi dan jam operasional</em></p>
+</div>
+
+### ℹ️ Halaman Tentang Kami
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/Tentang_Kami.png" alt="About Page" width="800"/>
+<p><em>Informasi tentang platform, visi misi, dan tim founder</em></p>
+</div>
+
+### 📱 Responsive Design
+
+<div align="center">
+<img src="/assets/images/screenshot tampilan/mobile.jpg" alt="Mobile Responsive" width="400"/>
+<p><em>Tampilan mobile yang responsive untuk semua perangkat</em></p>
+</div>
+
 ## 👥 Tim Founder
 
 - **Damar Satriatama Putra** - Chief Executive Officer
@@ -287,7 +365,7 @@ Menghapus course berdasarkan ID.
 ## 📞 Kontak
 
 - **Email:** info@diajar.in
-- **Website:** [diajar.in](http://localhost/UTS_WEB1)
+- **Website:** [diajar.in](http://diajarin.wuaze.com)
 - **GitHub:** [BayuAjiPrayoga](https://github.com/BayuAjiPrayoga)
 
 ## 📝 License
